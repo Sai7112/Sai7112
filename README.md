@@ -1,4 +1,4 @@
-# Hi, I'm Sai
+# Hi, I'm Sai Krishna Reddy
 
 I'm currently pursuing my M.Tech in Artificial Intelligence and Machine Learning. I'm interested in understanding how machine learning works and applying it to real-world problems.
 
